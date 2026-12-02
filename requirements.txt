@@ -1,0 +1,7 @@
+torch>=2.1
+numpy
+soundfile
+MPSENet==1.0.3
+safetensors
+huggingface_hub
+clearvoice==0.1.2
