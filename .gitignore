@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Challenge data, results and locally prepared model files
+/input/
+/output/
+/checkpoints/
+/vendor_mpsenet/
+*.wav
